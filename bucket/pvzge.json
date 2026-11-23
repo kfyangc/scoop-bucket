@@ -1,10 +1,10 @@
 {
-    "version": "0.16.24",
+    "version": "0.16.31",
     "description": "PvZ2 Gardendless | A rewritten Plants vs Zombies 2 PC port",
     "homepage": "https://pvzge.com",
     "license": "Apache-2.0 license",
-    "url": "https://storage.pvzge.com/pvzge-0.16.24.zip",
-    "hash": "ea803cfe1ed5f4ef502ef29d05e50cc607e034255ce916b1ff484d98ff5e5168",
+    "url": "https://storage.pvzge.com/pvzge-0.16.31.zip",
+    "hash": "56ace20f0d432fea3bafce1161e92c76c7d830066a3168867bd70d9467d31739",
     "pre_install": "Rename-Item \"$dir\\pvzge-$version.exe\" \"$dir\\pvzge.exe\"",
     "shortcuts": [
         [
